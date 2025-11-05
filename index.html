@@ -1,236 +1,388 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<title>Grade 10 English HL – Paper 2 Study Guide</title>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<title>Grade 10 English HL — Paper 2 Study Guide (SPARK Blue Downs)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  --primary:#0077C8; /* Academic Navy Blue */
+  --primary:#0077C8; /* Academic Navy */
   --ink:#1a1a1a;
   --muted:#555;
   --rule:#d9dce3;
   --paper:#ffffff;
-  --table-stripe:#f8faff;
+  --table-stripe:#f9fbff;
+  --banner-shadow:#004d82;
+  --callout:#f3f8ff;
+  --chip:#eef3fa;
+  --highlight:#fff6a2; /* annotation highlight */
 }
 
-html,body{
-  background:var(--paper);
-  margin:0; padding:0;
-  color:var(--ink);
-  font-family:"Libre Baskerville", serif;
-  line-height:1.45;
-}
+/* Base */
+html,body{margin:0;background:var(--paper);color:var(--ink);}
+body{font-family:"Libre Baskerville", serif;line-height:1.45;}
+.page{max-width:900px;margin:40px auto 80px;padding:0 24px;}
 
-.page{
-  max-width:900px;
-  margin:40px auto 80px;
-  padding:0 24px;
-}
+/* Header banner */
+.header-banner{width:100%;background:var(--primary);color:#fff;display:flex;align-items:center;padding:14px 20px;border-bottom:4px solid var(--banner-shadow);}
+.header-banner img{height:60px;margin-right:14px;}
+.school-name{font-family:"Source Sans 3",sans-serif;font-size:22px;font-weight:700}
 
-/* HEADER BANNER */
-.header-banner{
-  width:100%;
-  background:var(--primary);
-  color:white;
-  display:flex;
-  align-items:center;
-  padding:14px 22px;
-  box-sizing:border-box;
-  border-bottom:4px solid #004d82;
-}
-.header-banner img{
-  height:60px;
-  margin-right:18px;
-}
-.header-banner .school-info{
-  font-family:"Source Sans 3", sans-serif;
-  font-size:20px;
-  font-weight:700;
-}
+/* Cover */
+.cover{text-align:center;margin:56px 0 48px;}
+.cover-title{font-size:32px;font-weight:700;color:var(--primary);margin:0 0 8px}
+.cover-sub{font-family:"Source Sans 3",sans-serif;font-size:18px;color:var(--muted);margin:2px 0}
+.cover-small{font-family:"Source Sans 3",sans-serif;font-size:14px;margin-top:12px}
 
-/* TITLE */
-.title{
-  text-align:center;
-  font-size:30px;
-  font-weight:700;
-  margin:24px 0 4px;
-  color:var(--primary);
-}
-.subtitle{
-  text-align:center;
-  font-family:"Source Sans 3", sans-serif;
-  color:var(--muted);
-  font-weight:600;
-  margin-bottom:32px;
-}
-
-/* Toolbar */
-.toolbar{
-  display:flex;
-  justify-content:flex-end;
-  margin-bottom:24px;
-}
+/* Toolbar / button */
+.toolbar{display:flex;justify-content:flex-end;margin:0 0 24px}
 button#downloadBtn{
-  font-family:"Source Sans 3", sans-serif;
-  font-size:15px;
-  font-weight:600;
-  padding:10px 18px;
-  border-radius:10px;
-  border:1px solid #a9b7d0;
-  background:linear-gradient(to bottom,#ffffff,#e7eef9);
-  color:#2f3a56;
-  cursor:pointer;
-  transition:0.25s;
-  box-shadow:0 1px 3px rgba(0,0,0,0.12);
+  font-family:"Source Sans 3",sans-serif;font-size:15px;font-weight:600;
+  padding:10px 18px;border-radius:10px;border:1px solid #a9b7d0;
+  background:linear-gradient(to bottom,#ffffff,#e7eef9);color:#2f3a56;
+  cursor:pointer;transition:.25s;box-shadow:0 1px 3px rgba(0,0,0,.12)
 }
-button#downloadBtn:hover{
-  background:linear-gradient(to bottom,#f6f9ff,#dbe6f7);
-  transform:translateY(-1px);
-}
+button#downloadBtn:hover{background:linear-gradient(to bottom,#f6f9ff,#dbe6f7);transform:translateY(-1px)}
 
 /* Headings */
-h2{
-  margin-top:36px;
-  color:var(--primary);
-  border-top:3px solid var(--rule);
-  padding-top:8px;
-}
+h2{margin-top:36px;color:var(--primary);border-top:3px solid var(--rule);padding-top:8px}
+h3{color:#222;margin-top:24px}
+h4{font-family:"Source Sans 3",sans-serif;margin:14px 0 6px}
 
-/* Tables */
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:12px 0 18px;
-  font-family:"Source Sans 3", sans-serif;
-}
-th,td{
-  padding:10px;
-  border:1px solid #e7e9f0;
-}
-th{
-  background:#eef3fa;
-  font-weight:700;
-}
-tr:nth-child(even) td{
-  background:var(--table-stripe);
-}
+/* Chips / small tags */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.chip{background:var(--chip);border:1px solid #e7e9f0;border-radius:999px;padding:4px 10px;font-family:"Source Sans 3",sans-serif;font-size:13px}
 
 /* Callouts */
-.callout{
-  border-left:4px solid var(--primary);
-  background:#f3f8ff;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-  font-family:"Source Sans 3", sans-serif;
-}
+.callout{border-left:4px solid var(--primary);background:var(--callout);padding:14px;border-radius:8px;font-family:"Source Sans 3",sans-serif;margin:16px 0}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-family:"Source Sans 3",sans-serif}
+th,td{padding:10px;border:1px solid #e7e9f0}
+th{background:#eef3fa;font-weight:700}
+tr:nth-child(even) td{background:var(--table-stripe)}
+
+/* Poetry boxes */
+.poem-box{border:1px solid var(--rule);border-radius:10px;padding:16px;margin:12px 0;background:#fff}
+.poem-title{font-weight:700;margin:0 0 4px}
+.poem-author{font-family:"Source Sans 3",sans-serif;color:var(--muted);margin:0 0 10px;font-size:14px}
+.poem-text{white-space:pre-wrap}
+.mark{background:var(--highlight);padding:0 2px;border-radius:3px}
+
+/* Footnotes */
+.fn{font-size:.9em;color:#2f3a56;font-family:"Source Sans 3",sans-serif}
+sup{font-family:"Source Sans 3",sans-serif;color:#2f3a56}
 
 /* Page break for PDF */
-.page-break{
-  page-break-before:always;
-}
+.page-break{page-break-before:always}
 
-@media print{
-  .toolbar{display:none!important;}
-}
+/* Print */
+@media print{.toolbar{display:none!important}}
 </style>
 </head>
-
 <body>
 
 <!-- HEADER -->
 <div class="header-banner">
   <img src="spark_logo_upscaled.png" alt="SPARK Schools Logo">
-  <div class="school-info">SPARK Blue Downs</div>
+  <div class="school-name">SPARK Blue Downs</div>
 </div>
 
-<div class="page" id="doc">
-
-<h1 class="title">Grade 10 English HL</h1>
-<p class="subtitle">Paper 2 Study Guide</p>
-
-<div class="toolbar">
-  <button id="downloadBtn">⬇️ Download PDF</button>
+<!-- COVER -->
+<div class="page cover" id="doc">
+  <div class="cover-title">ENGLISH HOME LANGUAGE</div>
+  <div class="cover-sub">Grade 10 — Paper 2 Study Guide</div>
+  <div class="cover-sub">Poetry & Romeo and Juliet</div>
+  <div class="cover-small">Prepared for SPARK Blue Downs • 2025</div>
 </div>
 
-<!-- TABLE OF CONTENTS -->
-<h2>Table of Contents</h2>
-<ol>
-  <li>How Paper 2 Works</li>
-  <li>Poetry Section
-    <ul>
-      <li>Sonnet 18</li>
-      <li>a young man’s thoughts before June 16</li>
-      <li>Caged Bird</li>
-      <li>Soccer, Karoo Style</li>
-    </ul>
-  </li>
-  <li>Drama Section: Romeo and Juliet</li>
-</ol>
+<div class="page">
+  <div class="toolbar"><button id="downloadBtn">⬇️ Download PDF</button></div>
 
-<hr>
+  <!-- TABLE OF CONTENTS -->
+  <h2>Table of Contents</h2>
+  <ol>
+    <li>How Paper 2 Works</li>
+    <li>Section A: Poetry
+      <ul>
+        <li>Sonnet 18 (full text + full annotations)</li>
+        <li>a young man’s thoughts before June 16 (full text + full annotations)</li>
+        <li>Caged Bird (full text + full annotations)</li>
+        <li>Soccer, Karoo Style (full text + full annotations)</li>
+      </ul>
+    </li>
+    <li>Section B: Drama — Romeo and Juliet</li>
+  </ol>
 
-<h2>How Paper 2 Works</h2>
-<p>Paper 2 tests your understanding of Literature — Poetry & Romeo and Juliet.</p>
+  <!-- HOW PAPER 2 WORKS -->
+  <h2>How Paper 2 Works</h2>
+  <table>
+    <tr><th>Section</th><th>What You Do</th><th>Marks</th></tr>
+    <tr><td><strong>Poetry</strong></td><td>1 essay (200–250 words) + 2 contextual</td><td>30</td></tr>
+    <tr><td><strong>Drama</strong></td><td>Essay (300–350 words) + contextual</td><td>50</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td><strong>80</strong></td></tr>
+  </table>
+  <div class="callout"><strong>Time:</strong> 2 hours 30 minutes • <strong>Focus:</strong> not just what happens, but how language creates meaning.</div>
 
-<table>
-<tr><th>Section</th><th>What You Do</th><th>Marks</th></tr>
-<tr><td>Poetry</td><td>1 essay + 2 contextual</td><td>30</td></tr>
-<tr><td>Drama</td><td>Essay + contextual</td><td>50</td></tr>
-<tr><td>Total</td><td></td><td>80</td></tr>
-</table>
+  <h3>Contextual Answer Guide</h3>
+  <table>
+    <tr><th>Marks</th><th>How to Answer</th></tr>
+    <tr><td>2</td><td>One point + one explanation</td></tr>
+    <tr><td>3</td><td>Identify + explain + short quote (3–6 words)</td></tr>
+    <tr><td>4</td><td>Identify + explain + small evidence + link to theme</td></tr>
+  </table>
+  <div class="chips">
+    <div class="chip">Use short quotes</div>
+    <div class="chip">Always link to the question</div>
+    <div class="chip">PEEL for essays</div>
+  </div>
 
-<div class="callout"><strong>Time:</strong> 2 hrs 30 mins</div>
+  <div class="page-break"></div>
 
-<h2>Section A: Poetry</h2>
+  <!-- SECTION A: POETRY -->
+  <h2>Section A: Poetry</h2>
 
-<h3>Sonnet 18 — Shakespeare</h3>
-<p><em>Sonnet 18</em> reflects on beauty, time, and immortality...</p>
+  <!-- SONNET 18 (PUBLIC DOMAIN, FULL) -->
+  <h3>Sonnet 18 — William Shakespeare</h3>
+  <div class="poem-box">
+    <p class="poem-title">Sonnet 18</p>
+    <p class="poem-author">William Shakespeare (Public Domain) • Annotated</p>
+    <div class="poem-text">
+Shall I compare thee to a <span class="mark" title="Opening comparison sets extended metaphor for the whole sonnet.">summer’s day?</span>
+Thou art more lovely and more <span class="mark" title="‘Temperate’ = balanced, stable; unlike summer’s extremes.">temperate</span>:
+<span class="mark" title="Harsh, disruptive nature undermines ‘summer’.">Rough winds do shake</span> the darling buds of May,
+And <span class="mark" title="Time/lease metaphor: summer is short-lived.">summer’s lease hath all too short a date</span>:
+Sometime too hot the <span class="mark" title="Sun personified as ‘eye of heaven’.">eye of heaven</span> shines,
+And often is his <span class="mark" title="‘Gold complexion’ of the sun dims; even beauty fades.">gold complexion dimmed</span>;
+And <span class="mark" title="‘Every fair from fair’ = all beautiful things lose beauty.">every fair from fair sometime declines</span>,
+By chance or nature’s changing course untrimmed;
+<span class="mark" title="Volta (line 9): shift to immortality claim.">But thy eternal summer shall not fade</span>
+Nor lose possession of that fair thou ow’st;
+Nor shall <span class="mark" title="Death personified; the poem defies him.">Death brag</span> thou wander’st in his shade,
+When in <span class="mark" title="‘Eternal lines’ = poetry as preservation.">eternal lines</span> to time thou grow’st:
+<span class="mark" title="Couplet seals the argument with confidence.">So long as men can breathe, or eyes can see,</span>
+<span class="mark" title="Art preserves beauty; poem gives life.">So long lives this, and this gives life to thee.</span>
+    </div>
+  </div>
 
-<h3>a young man’s thoughts before June 16</h3>
-<p>Set before the Soweto Uprising, this poem...</p>
+  <h4>Introduction</h4>
+  <p><em>Sonnet 18</em> contrasts nature’s unstable summer with the beloved’s lasting beauty. At the <strong>volta</strong>, the poet claims poetry grants immortality, confirmed by the emphatic couplet.</p>
 
-<h3>Caged Bird — Angelou</h3>
-<p>Angelou contrasts freedom and oppression...</p>
+  <h4>Key moves for your essay</h4>
+  <ul>
+    <li><strong>Contrast:</strong> nature’s flaws vs. the beloved’s constancy</li>
+    <li><strong>Art vs time:</strong> “eternal lines” defeat decay and death</li>
+    <li><strong>Form:</strong> Shakespearean sonnet; volta at line 9; summative couplet</li>
+  </ul>
 
-<h3>Soccer, Karoo Style</h3>
-<p>A humorous celebration of rural joy & community...</p>
+  <table>
+    <tr><th>Device</th><th>Example</th><th>Effect</th></tr>
+    <tr><td>Imagery</td><td>“Rough winds… buds of May”</td><td>Nature can damage beauty</td></tr>
+    <tr><td>Metaphor</td><td>“Eternal summer”</td><td>Suggests permanent loveliness</td></tr>
+    <tr><td>Personification</td><td>“Death shall not brag”</td><td>Poetry denies Death’s victory</td></tr>
+    <tr><td>Structure</td><td>Volta & couplet</td><td>Logical shift; decisive conclusion</td></tr>
+  </table>
 
-<div class="page-break"></div>
+  <!-- A YOUNG MAN'S THOUGHTS (FULL, FROM YOUR PDF) -->
+  <h3>“a young man’s thoughts before June 16” — Fhazel Johennesse</h3>
+  <div class="poem-box">
+    <p class="poem-title">a young man’s thoughts before June 16</p>
+    <p class="poem-author">Fhazel Johennesse • Annotated</p>
+    <div class="poem-text">
+<span class="mark" title="Future-oriented journey toward struggle/responsibility.">1   tomorrow i travel on a road</span>
+<span class="mark" title="Climb = hardship; destiny.">2   that winds to the top of the hill</span>
+<span class="mark" title="He carries memory, not possessions.">3   i take with me only the sweet</span>
+<span class="mark" title="Nostalgia grounds courage.">4   memories of my youth</span>
+<span class="mark" title="Personal cost: leaving family.">5   my heart aches for my mother</span>
+<span class="mark" title="Ordinary joy before sacrifice.">6   for Friday nights with friends</span>
+<span class="mark" title="Vivid domestic image of community.">7   around a table with the broad belch of beer</span>
+<span class="mark" title="Requests comfort before danger.">8   i ask only for a sad song</span>
+<span class="mark" title="Downturned eyes = sorrow; empathy.">9   sung by a woman with downturned eyes</span>
+<span class="mark" title="Elder musician: tradition; memory.">10 and strummed by an old man with</span>
+<span class="mark" title="Burden etched in his face.">11 a broken brow</span>
+<span class="mark" title="Urgent plea; ritual of courage.">12 o sing my sad song sing for me</span>
+<span class="mark" title="Foreknowledge of bloodshed; June 16.">13 for my sunset is drenched with red</span>
+    </div>
+  </div>
 
-<h2>Section B: Romeo and Juliet</h2>
-<p><em>Romeo and Juliet</em> is a tragedy about love in a world of conflict...</p>
+  <h4>Introduction</h4>
+  <p>On the eve of the <strong>Soweto Uprising (16 June 1976)</strong>, the speaker recalls childhood warmth while facing sacrifice ahead. Tone: reflective, solemn, courageous.</p>
 
-<table>
-<tr><th>Cause</th><th>Effect</th></tr>
-<tr><td>Feud</td><td>Secrecy & tension</td></tr>
-<tr><td>Haste</td><td>Impulsive decisions</td></tr>
-<tr><td>Miscommunication</td><td>Tragic ending</td></tr>
-</table>
+  <table>
+    <tr><th>Image</th><th>Meaning</th></tr>
+    <tr><td>Road / hill</td><td>Destiny and hardship</td></tr>
+    <tr><td>Mother & friends</td><td>Personal ties and cost</td></tr>
+    <tr><td>“Sunset… red”</td><td>Violence; end of innocence</td></tr>
+  </table>
+
+  <h4>High-yield micro quotes</h4>
+  <ul>
+    <li>“road… top of the hill” → journey into struggle</li>
+    <li>“sad song” → ritual courage and mourning</li>
+    <li>“drenched with red” → anticipated bloodshed</li>
+  </ul>
+
+  <!-- CAGED BIRD (FULL, FROM YOUR PDF) -->
+  <h3>“Caged Bird” — Maya Angelou</h3>
+  <div class="poem-box">
+    <p class="poem-title">Caged Bird</p>
+    <p class="poem-author">Maya Angelou • Annotated</p>
+    <div class="poem-text">
+<span class="mark" title="Freedom, energy, natural ease.">A free bird leaps</span>
+<span class="mark" title="Effortless movement.">on the back of the wind</span>
+and <span class="mark" title="Unrestricted travel.">floats downstream</span>
+till the current ends
+and dips his wing
+in the <span class="mark" title="Warmth, opportunity.">orange sun rays</span>
+and <span class="mark" title="Claiming space and rights.">dares to claim the sky.</span>
+
+<span class="mark" title="Volta to confinement.">But a bird that stalks</span>
+down his <span class="mark" title="Narrow options; restricted viewpoint.">narrow cage</span>
+can seldom see through
+his bars of <span class="mark" title="Bar = obstacle; rage = anger at injustice.">rage</span>
+his wings are clipped and his feet are tied
+so he <span class="mark" title="Voice persists despite oppression.">opens his throat to sing.</span>
+
+The caged bird sings
+with a <span class="mark" title="Fear + courage.">fearful trill</span>
+of things <span class="mark" title="Hopes beyond current limits.">unknown</span>
+but <span class="mark" title="Desire endures.">longed for</span> still
+and his tune is heard
+on the <span class="mark" title="Hope carries across distance.">distant hill</span>
+for the caged bird
+<span class="mark" title="Refrain: central theme of freedom.">sings of freedom.</span>
+
+The free bird thinks of another breeze
+and the trade winds soft through the sighing trees
+and the fat worms waiting on a dawn-bright lawn
+and he names the sky his own.
+
+But a caged bird stands on the grave of dreams
+his shadow shouts on a nightmare scream
+his wings are clipped and his feet are tied
+so he opens his throat to sing.
+    </div>
+  </div>
+
+  <h4>Introduction</h4>
+  <p>Angelou contrasts liberty and oppression. The caged bird’s <strong>song</strong> becomes a symbol of hope and dignity — the human spirit refusing silence.</p>
+
+  <table>
+    <tr><th>Free Bird</th><th>Caged Bird</th></tr>
+    <tr><td>Movement, opportunity, ownership of sky</td><td>Restriction, anger, hopeful song</td></tr>
+  </table>
+
+  <h4>High-yield micro quotes</h4>
+  <ul>
+    <li>“bars of rage” → systemic constraints + anger</li>
+    <li>“fearful trill” → trembling courage</li>
+    <li>“distant hill” → reach of hope</li>
+  </ul>
+
+  <!-- SOCCER, KAROO STYLE (FULL, FROM YOUR PDF) -->
+  <h3>“Soccer, Karoo Style” — Clive Lawrence</h3>
+  <div class="poem-box">
+    <p class="poem-title">Soccer, Karoo Style</p>
+    <p class="poem-author">Clive Lawrence • Annotated</p>
+    <div class="poem-text">
+We had to <span class="mark" title="Colloquial, playful tone; rural setting.">shoo</span> a fat sow, three piglets
+and a family of chickens off the pitch,
+then carry a <span class="mark" title="somnambulant = sleepwalking; slow and oblivious.">somnambulant</span><sup>1</sup> <span class="mark" title="Large, gentle breed; comic contrast with soccer.">great dane</span><sup>2</sup>
+from the penalty spot before the game
+co could begin. Shortly after half-time <span class="mark" title="Broken ‘co could’ reflects casual voice or OCR; context: ‘could’.">(could)</span>
+our goalkeeper hoofed the ball skyward
+and it <span class="mark" title="Metaphor: ‘burst into flower’ = inflated, blossoming shape.">burst into flower</span> and wobbled
+to earth.
+
+Both captains tried to shove the bulging
+rubber back into its pod, but, with a sad
+<span class="mark" title="Onomatopoeia; gentle, comic death of the ball.">pssst</span>, it died. I thought that was the end
+of the game, but someone quickly collected
+old socks and underpants and stuffed them
+inside the leather casing, and the game
+went on, to end in a goalless draw.
+
+The teams trooped off the pitch
+and the great dane, with a deep sigh,
+slouched towards the penalty spot.
+    </div>
+    <p class="fn"><sup>1</sup> somnambulant = sleepwalking; drowsy movement • <sup>2</sup> Great Dane = very large dog</p>
+  </div>
+
+  <h4>Introduction</h4>
+  <p>A warm, humorous portrait of community soccer in the Karoo: animals roam the field, the ball “dies,” and the game continues with improvised fixes — celebrating resilience and joy.</p>
+
+  <h4>Humour engines</h4>
+  <ul>
+    <li>Animal interruptions (sow, piglets, chickens, Great Dane)</li>
+    <li>Metaphor: ball “burst into flower” + “pod”</li>
+    <li>DIY fix with socks and underpants</li>
+    <li>Deadpan ending: the Great Dane returns to the spot</li>
+  </ul>
+
+  <div class="page-break"></div>
+
+  <!-- SECTION B: DRAMA -->
+  <h2>Section B: Drama — Romeo and Juliet (William Shakespeare)</h2>
+  <div class="callout"><strong>Introduction:</strong> Two lovers from feuding families marry in secret. In a world ruled by honour, pride, and violence, their impulsive choices and tragic miscommunication lead to their deaths. The play exposes how love can be powerful yet fragile within a rigid society.</div>
+
+  <h3>Why their love is doomed (essay anchors)</h3>
+  <table>
+    <tr><th>Reason</th><th>Explanation</th></tr>
+    <tr><td>Family feud</td><td>Forces secrecy and tension</td></tr>
+    <tr><td>Haste</td><td>Marriage within a day; little counsel</td></tr>
+    <tr><td>Street violence & deaths</td><td>Mercutio/Tybalt → banishment</td></tr>
+    <tr><td>Friar’s risky plan</td><td>Letter fails at the key moment</td></tr>
+    <tr><td>Miscommunication</td><td>Romeo believes Juliet is dead</td></tr>
+  </table>
+
+  <h3>High-yield mini quotes (short, safe)</h3>
+  <ul>
+    <li>“Wherefore art thou Romeo?” → Why must you be a Montague?</li>
+    <li>“young men’s love… in their eyes” → Friar’s warning</li>
+    <li>“A plague o’ both your houses!” → cost of feud</li>
+    <li>“I defy you, stars!” → fate vs agency</li>
+  </ul>
+
+  <h3>Answering technique</h3>
+  <ul>
+    <li><strong>Poetry essay (200–250):</strong> PEEL; analyse how devices create meaning; 3–6 short quotes total</li>
+    <li><strong>Drama essay (300–350):</strong> cause → consequence → theme; integrate short quotes; conclude by echoing the prompt</li>
+    <li><strong>Contextual:</strong> Identify + explain + micro-evidence; link to theme for 4 marks</li>
+  </ul>
 
 </div>
 
+<!-- PDF script -->
 <script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"></script>
 <script>
 const btn = document.getElementById('downloadBtn');
 const toolbar = document.querySelector('.toolbar');
 
 btn.addEventListener('click', () => {
-  const element = document.getElementById('doc');
-
+  const element = document.body; // whole doc, including cover
   const opt = {
-    margin: [10, 12, 16, 12],
-    filename: 'Grade10_Paper2_Study_Guide.pdf',
-    html2canvas: { scale: 2 },
-    jsPDF: { unit:'mm', format:'a4', orientation:'portrait'}
+    margin:[10,12,16,12],
+    filename:'Grade10_Paper2_Study_Guide_SPARK_BlueDowns.pdf',
+    image:{ type:'jpeg', quality:0.98 },
+    html2canvas:{ scale:2, useCORS:true, letterRendering:true },
+    jsPDF:{ unit:'mm', format:'a4', orientation:'portrait' },
+    pagebreak:{ mode:['css','legacy'] }
   };
 
-  html2pdf().from(element).set(opt).save().then(() => {
-    toolbar.style.display = 'none';
+  html2pdf().from(element).set(opt).toPdf().get('pdf').then((pdf)=>{
+    const total = pdf.internal.getNumberOfPages();
+    pdf.setFontSize(9); pdf.setTextColor(120);
+    for(let i=1;i<=total;i++){
+      pdf.setPage(i);
+      const w = pdf.internal.pageSize.getWidth();
+      const h = pdf.internal.pageSize.getHeight();
+      pdf.text(`Page ${i} of ${total}`, w-26, h-8);
+    }
+  }).save().then(()=>{
+    toolbar.style.display = 'none'; // hide after download
   });
 });
 </script>
